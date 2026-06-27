@@ -1,0 +1,154 @@
+body{
+    width:100%;
+    background-color: rgba(223, 224, 224, 0.795);
+    display: flex;
+    justify-content: center;
+}
+
+img{
+    border: solid 1px white;
+    border-radius: 50%;
+    width:40px;
+}
+
+.main{
+    max-width:1440px;
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas:"on on tw fi"
+                        "th fo fo fi";
+    gap:25px;
+    align-items: stretch;
+    margin-top: 100px ;
+    height: auto;
+}
+
+.one{
+    color: white;
+    background-color: #7541C8;
+    border-radius: 15px;
+    grid-area:on;
+    display:flex;
+    flex-direction: column;
+    padding: 35px;
+    background-image: url('images/bg-pattern-quotation.svg'); 
+    background-repeat: no-repeat;
+    background-position: top 0 right 15%;
+    background-size: 150px;
+
+}
+
+.two{
+    color: white;
+    background-color: #48556A;
+    border-radius: 15px;
+    grid-area:tw;
+    display:flex;
+    flex-direction: column;
+    padding: 35px;
+}
+
+.three{
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    grid-area: th;
+    display: flex;
+    flex-direction: column;
+    padding: 35px;
+}
+
+.four{
+    color: white;
+    background-color: #19212E;
+    border-radius: 15px;
+    grid-area:fo;
+    display:flex;
+    flex-direction: column;
+    padding: 35px;
+}
+
+.five{
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    grid-area:fi;
+    display:flex;
+    flex-direction: column;
+    padding: 35px;
+}   
+
+h1{
+    font-size: 20px;
+}
+
+p{
+    font-size: 10px;
+}
+
+.name{
+    font-size: 15px;
+    margin: 0;
+    
+}
+
+.pro {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 15px;
+    align-items: center;
+}
+
+.pro img {
+    grid-row: 1 / 3;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+}
+
+.pro .name {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.pro span {
+    grid-column: 2;
+    grid-row: 2;
+    font-size: 11px;
+    opacity: 0.5;
+}
+
+.story{
+    font-size: 15px;
+    margin-bottom: -15px;
+    opacity: 70%;
+}
+
+.own{
+    font-size: 15px;
+    margin-bottom: -15px;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+
+    .main {
+        margin-top: 40px; 
+        grid-template-columns: 1fr; 
+        grid-template-areas:
+            "on"
+            "tw"
+            "th"
+            "fo"
+            "fi";
+    }
+
+    h1 {
+        font-size: 18px;
+    }
+}
